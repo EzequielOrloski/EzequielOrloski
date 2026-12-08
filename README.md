@@ -48,6 +48,7 @@ frontends em React/TypeScript e serviços em Java.
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![DevExtreme](https://img.shields.io/badge/DevExtreme-FF7200?style=flat-square&logoColor=white)
+![Flutter](https://img.shields.io/badge/flutter-FF7250?style=flat-square&logoColor=white)
 
 **Banco de dados & Backend**
 
