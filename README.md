@@ -62,6 +62,7 @@ frontends em React/TypeScript e serviços em Java.
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/pl_sql-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 ## 💡 Habilidades
